@@ -128,8 +128,8 @@
     margin-top: 15px;
 }
 
-@media (max-width: 600px) {
-    .books-list {
+@media (max-width: 768px) {
+      .books-list {
         padding: 20px 15px 50px;
     }
 
@@ -137,10 +137,6 @@
         width: 100%;
         max-width: 300px;
     }
-}
-
-
-@media (max-width: 768px) {
     .books-filter {
         padding: 0 20px 40px;
     }
